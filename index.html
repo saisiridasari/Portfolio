@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sai Siri Reddy Dasari — Portfolio</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="flower-field" id="flowerField"></div>
+
+<nav class="site-nav" id="navbar">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a href="#" class="nav-logo">SSR<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-grid-bg"></div>
+  <div class="container" style="position:relative;z-index:2;">
+    <div class="row align-items-center">
+      <div class="col-lg-8">
+        <h1><em>Dasari</em><br>Sai Siri Reddy</h1>
+        <p class="hero-sub">
+          Aspiring Software Engineer building intelligent systems at the intersection of full-stack development and machine learning.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary-custom"><i class="fas fa-arrow-down"></i> View Projects</a>
+          <a href="#contact" class="btn-outline-custom"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="stat-num">9.43</div><div class="stat-label">CGPA</div></div>
+          <div><div class="stat-num">5+</div><div class="stat-label">Projects Built</div></div>
+          <div><div class="stat-num">2</div><div class="stat-label">Certifications</div></div>
+          <div><div class="stat-num">2027</div><div class="stat-label">Graduating</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="vine-divider" viewBox="0 0 1200 32" preserveAspectRatio="none" style="display:block;background:transparent;">
+  <path d="M0 16 Q150 4 300 16 Q450 28 600 16 Q750 4 900 16 Q1050 28 1200 16" fill="none" stroke="#c9b89a" stroke-width="1.2" opacity=".5"/>
+  <circle cx="300" cy="16" r="3" fill="#d4a89a" opacity=".6"/>
+  <circle cx="600" cy="16" r="3" fill="#b8c9a8" opacity=".6"/>
+  <circle cx="900" cy="16" r="3" fill="#c9b89a" opacity=".6"/>
+</svg>
+
+<section class="about-section section" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 fade-up">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-heading" style="color:var(--paper);">Building tomorrow's software, today.</h2>
+        <p style="color:rgba(250,248,244,.6);font-weight:300;max-width:480px;line-height:1.7;font-size:1rem;">
+          Third-year CS student at SR University, Warangal — passionate about AI, full-stack development, and turning complex ideas into clean, working software.
+        </p>
+      </div>
+      <div class="col-lg-7 fade-up">
+        <div class="cgpa-badge">
+          <div class="cgpa-num">9.43</div>
+          <div class="cgpa-label">Current CGPA<br><span style="opacity:.6">B.Tech CSE · 2023–2027</span></div>
+        </div>
+        <p class="about-body" style="margin-bottom:1.25rem;">
+          I'm a self-driven developer with hands-on experience building full-stack systems, ML pipelines, and AI-powered applications. From RAG chatbots to health analytics platforms, I love solving meaningful problems with code.
+        </p>
+        <p class="about-body" style="margin-bottom:1.75rem;">
+          Outside class, I participate in hackathons, earn industry certifications, and continuously sharpen my skills across the entire stack — from database modeling to UI polish.
+        </p>
+        <div class="skills-grid">
+          <span class="skill-chip">Python</span><span class="skill-chip">Java</span><span class="skill-chip">JavaScript</span>
+          <span class="skill-chip">SQL</span><span class="skill-chip">React</span><span class="skill-chip">Node.js</span>
+          <span class="skill-chip">Flask</span><span class="skill-chip">MongoDB</span><span class="skill-chip">MySQL</span>
+          <span class="skill-chip">Machine Learning</span><span class="skill-chip">NLP</span><span class="skill-chip">AWS</span>
+          <span class="skill-chip">Git</span><span class="skill-chip">Docker</span><span class="skill-chip">Socket.io</span>
+          <span class="skill-chip">FAISS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="vine-divider" viewBox="0 0 1200 32" preserveAspectRatio="none" style="display:block;background:var(--ink);">
+  <path d="M0 16 Q200 28 400 16 Q600 4 800 16 Q1000 28 1200 16" fill="none" stroke="#6b7f52" stroke-width="1" opacity=".35"/>
+</svg>
+
+<!-- experience + projects use a transparent bg so the flower layer shows through -->
+<section class="section" id="experience" style="background:transparent;">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col fade-up">
+        <span class="section-tag">Experience</span>
+        <h2 class="section-heading">Where I've worked &amp; built.</h2>
+      </div>
+    </div>
+    <div class="fade-up">
+      <div class="exp-item">
+        <div class="exp-header">
+          <div>
+            <div class="exp-role">NLI for MongoDB — Hackathon Project</div>
+            <div class="exp-org">Self-directed · Full Stack Lead</div>
+          </div>
+          <span class="exp-date">Jan 2026 – Feb 2026</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Developed a full-stack system that converts natural language queries into MongoDB queries using a local LLM.</li>
+          <li>Built a Node.js + Express backend to generate and execute dynamic MongoDB filters and aggregation pipelines.</li>
+          <li>Designed a React-based interface enabling users to query databases in plain English and view structured results.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="exp-tag">Node.js</span><span class="exp-tag">React</span><span class="exp-tag">MongoDB</span>
+          <span class="exp-tag">Ollama</span><span class="exp-tag">NLP</span>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-header">
+          <div>
+            <div class="exp-role">AI &amp; ML Intern</div>
+            <div class="exp-org">AICTE</div>
+          </div>
+          <span class="exp-date">Jul 2024 – Sep 2024</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Implemented and evaluated various machine learning models for real-world applications using Amazon SageMaker.</li>
+          <li>Gained hands-on experience in data preprocessing, model training, and performance analysis.</li>
+          <li>Collaborated within a team to analyze complex datasets and derive actionable, data-driven insights.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="exp-tag">Amazon SageMaker</span><span class="exp-tag">Machine Learning</span>
+          <span class="exp-tag">Python</span><span class="exp-tag">Data Analysis</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects" style="background:transparent;">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col fade-up">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-heading">Things I've built.</h2>
+        <p class="section-sub">A selection of full-stack and AI projects built from scratch — each solving a real problem.</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 fade-up">
+        <div class="project-card">
+          <div class="project-num">01 / ML</div>
+          <div class="project-title">ML-driven Resume Analyzer</div>
+          <p class="project-desc">Full-stack web app that analyzes resumes and computes job match scores using ML. Implements NLP for skill extraction, entity recognition, and resume parsing.</p>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-tag">HTML/CSS/JS</span><span class="stack-tag">Flask</span>
+              <span class="stack-tag">NLP</span><span class="stack-tag">Machine Learning</span>
+            </div>
+            <a href="https://resumeanalyzer-d2ke.onrender.com" target="_blank" rel="noopener" class="btn-demo">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 fade-up">
+        <div class="project-card">
+          <div class="project-num">02 / Health-AI</div>
+          <div class="project-title">Health Timeline Intelligence System</div>
+          <p class="project-desc">AI-powered health analytics platform processing patient medical reports into longitudinal timelines, clinical summaries, and risk insights with an interactive dashboard.</p>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-tag">MERN Stack</span><span class="stack-tag">NLP</span>
+              <span class="stack-tag">Clinical Analytics</span><span class="stack-tag">PDF Extraction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 fade-up">
+        <div class="project-card">
+          <div class="project-num">03 / RAG</div>
+          <div class="project-title">RAG-Based Document Intelligence Chatbot</div>
+          <p class="project-desc">Retrieval-Augmented Generation app for PDF/TXT document processing with context-aware Q&A using semantic search, FAISS vector indexing, and Llama 3 integration.</p>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-tag">Python</span><span class="stack-tag">FastAPI</span>
+              <span class="stack-tag">FAISS</span><span class="stack-tag">Ollama / Llama 3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 fade-up">
+        <div class="project-card">
+          <div class="project-num">04 / Full-Stack</div>
+          <div class="project-title">TaskForge — Project Management Platform</div>
+          <p class="project-desc">Trello-inspired PM app with drag-and-drop Kanban, role-based access, real-time sync via Socket.io, file attachments, calendar scheduling, and workflow automation.</p>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-tag">MERN Stack</span><span class="stack-tag">Socket.io</span>
+              <span class="stack-tag">Cloudinary</span><span class="stack-tag">JWT</span>
+            </div>
+            <a href="https://task-forge-dusky.vercel.app/" target="_blank" rel="noopener" class="btn-demo">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 fade-up">
+        <div class="project-card">
+          <div class="project-num">05 / NLI</div>
+          <div class="project-title">Natural Language Interface for MongoDB</div>
+          <p class="project-desc">Hackathon project converting plain English into MongoDB queries using a local LLM, with Express pipelines and a React interface for structured result viewing.</p>
+          <div class="project-footer">
+            <div class="project-stack">
+              <span class="stack-tag">Node.js</span><span class="stack-tag">React</span>
+              <span class="stack-tag">MongoDB</span><span class="stack-tag">Ollama</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="certs-section section" id="certifications">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col fade-up">
+        <span class="section-tag">Certifications</span>
+        <h2 class="section-heading">Industry-recognized credentials.</h2>
+      </div>
+    </div>
+    <div class="row g-4 fade-up">
+      <div class="col-md-6">
+        <a href="https://www.credly.com/go/GJQRs3ibYgoXIPyFqNFjoQ" target="_blank" rel="noopener" class="cert-link">
+          <div class="cert-card">
+            <div class="cert-icon aws"><i class="fab fa-aws"></i></div>
+            <div>
+              <div class="cert-name">AWS Certified Cloud Practitioner <i class="fas fa-external-link-alt cert-ext"></i></div>
+              <div class="cert-org">Amazon Web Services · Credly</div>
+              <div class="cert-date">March 2026</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6">
+        <a href="https://www.credly.com/earner/earned/badge/cff43f66-23b0-4c96-99c0-6bc98adc23e6" target="_blank" rel="noopener" class="cert-link">
+          <div class="cert-card">
+            <div class="cert-icon mongo"><i class="fas fa-leaf"></i></div>
+            <div>
+              <div class="cert-name">MongoDB Certified Associate Developer <i class="fas fa-external-link-alt cert-ext"></i></div>
+              <div class="cert-org">MongoDB · Credly</div>
+              <div class="cert-date">April 2026</div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="row mt-5">
+      <div class="col">
+        <span class="section-tag" style="color:#c4b89a;">Achievements</span>
+        <h3 class="section-heading" style="color:var(--paper);font-size:1.8rem;margin-bottom:1.5rem;">Highlights.</h3>
+      </div>
+    </div>
+    <div class="row g-3 fade-up">
+      <div class="col-md-6">
+        <div class="ach-item">
+          <div class="ach-icon" style="color:var(--warm-gold);"><i class="fas fa-award"></i></div>
+          <div class="ach-text">
+            <strong>Academic Excellence Award</strong><br>
+            Awarded for outstanding performance in Computer Science during the 2024–2025 academic year.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="ach-item">
+          <div class="ach-icon" style="color:#8fad70;"><i class="fas fa-laptop-code"></i></div>
+          <div class="ach-text">
+            <strong>National Hackathons</strong><br>
+            Participated in national-level hackathons and attended a CSI Technical Workshop.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section section" id="contact" style="background:var(--parchment);">
+  <div class="container">
+    <div class="contact-card fade-up">
+      <h2>Let's work together.</h2>
+      <p>Open to internships, research roles, and exciting projects. Reach out — I'd love to connect.</p>
+      <div class="contact-links">
+        <a href="mailto:dasarisaisiri@email.com" class="contact-link"><i class="fas fa-envelope"></i> Email Me</a>
+        <a href="http://github.com/saisiridasari" target="_blank" class="contact-link"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/sai-siri-reddy-dasari-698300344/" target="_blank" class="contact-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://leetcode.com/u/dasari_saisiri/" target="_blank" class="contact-link"><i class="fas fa-code"></i> LeetCode</a>
+      </div>
+      <p style="margin-top:1.5rem;font-size:.78rem;color:rgba(250,248,244,.3);">Based in Hanamkonda, Telangana, India · +91-9573398218</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Sai Siri Reddy Dasari — Crafted with care.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>
